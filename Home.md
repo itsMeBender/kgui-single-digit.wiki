@@ -2,7 +2,7 @@ Welcome to the **kgui-single-digit**, **kgui-multi-digits** wiki!
 
 ## Intended goal (Jan. 2017)
 
-This element was created to allow updates of small numbers without keyboard usage. It's intention is, to be used as a user friendly data entry for medication (pill amount) and INR value, by patients. To be used in a production environment.
+This element was created to allow updates of small numbers without keyboard usage. It's intention is, to be used as a user friendly data entry for medication (pill amount) and INR value, by patients. To be used in a production environment as a Web App.
 
 When entering a number, using the keyboard, the keyboard overlay (Web App), will hide a large part of the screen. Where sometimes other important information is displayed. And to give the user an alternative of data entry. Because some numbers, like medication amount, changes slightly. Just one pill less or more. Opening a keyboard is then an overkill of UI.
 
@@ -17,7 +17,7 @@ This process reveals some integration problems, which I need to fix. When these 
 
 ## Future enhancements
 
-* Decimals (I'm working on this (july'17).
+* Time format.
 * Negative numbers.
 * Drag /  swipe to change numbers.
 * Number input by keyboard (on large numbers this is faster).
